@@ -104,7 +104,7 @@ def main():
         bid, commit, mhz = a.build_id, a.build_id[:8], a.mhz or ""
     else:
         log = open(os.path.join(d, "remote-job.log"), errors="replace").read()
-        bid = re.findall(r"^smol68k: BUILD_ID ([0-9a-f]{16})$", log, re.M)[-1]
+        bid = re.findall(r"^(?:\s*\|\s*)?smol68k: BUILD_ID ([0-9a-f]{16})$", log, re.M)[-1]
         div = int(re.findall(r"BUILD_CFG [0-9a-f]+\s+\(\d+ core\(s\), div (\d+)\)", log)[-1])
         commit, mhz = bid[:7], a.mhz or "%.1f" % (1000.0 / div)
     name = a.name or os.path.basename(d).replace("smol68k-as02-", "")

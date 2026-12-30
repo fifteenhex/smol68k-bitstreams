@@ -1,0 +1,6 @@
+smol68k-bitstreams (2026.12.30) unstable; urgency=medium
+
+  * Initial images: A3000 (68030 and 68040), A4000 (68040), A4000T + Picasso
+    IV, Quadra 800, SE/30, TT030, MVME147 and the multiboot bootstrap.
+
+ -- Daniel Palmer <me@0x0f.com>  Wed, 30 Dec 2026 10:40:36 +0900

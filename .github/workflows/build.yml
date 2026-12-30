@@ -1,0 +1,17 @@
+name: build
+on: [push, pull_request]
+jobs:
+  deb:
+    runs-on: ubuntu-latest
+    container: debian:trixie
+    steps:
+      - run: apt-get update && apt-get install -y --no-install-recommends ca-certificates git build-essential debhelper devscripts lintian python3 xz-utils fakeroot
+      - uses: actions/checkout@v7
+      - run: tools/check.sh
+      - run: dpkg-buildpackage -us -uc -b
+      - run: lintian --fail-on error ../smol68k-bitstreams_*_all.deb
+      - run: mkdir out && cp ../smol68k-bitstreams_*_all.deb out/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: deb
+          path: out/*.deb

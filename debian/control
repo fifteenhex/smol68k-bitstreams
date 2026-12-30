@@ -1,0 +1,14 @@
+Source: smol68k-bitstreams
+Section: misc
+Priority: optional
+Maintainer: Daniel Palmer <me@0x0f.com>
+Build-Depends: debhelper-compat (= 13), python3, xz-utils
+Standards-Version: 4.7.0
+Rules-Requires-Root: no
+
+Package: smol68k-bitstreams
+Architecture: all
+Depends: ${misc:Depends}
+Description: smol68k FPGA flash images and their manifest
+ Flash images for the AS02MC04 card, one per machine, and manifest.tsv
+ describing each (machine, label, build id, status), for the smol68k UI.

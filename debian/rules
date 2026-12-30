@@ -1,0 +1,19 @@
+#!/usr/bin/make -f
+%:
+	dh $@
+
+override_dh_auto_test:
+	tools/check.sh
+
+override_dh_auto_install:
+	install -d debian/smol68k-bitstreams/usr/share/smol68k-bitstreams/images
+	# the package carries the decompressed images: file column names them
+	sed "s/^\(images\/[^\t]*\.bin\)\.xz\t/\1\t/" manifest.tsv > debian/smol68k-bitstreams/usr/share/smol68k-bitstreams/manifest.tsv
+	for f in images/*.bin.xz; do \
+	  xz -dc $$f > debian/smol68k-bitstreams/usr/share/smol68k-bitstreams/images/$$(basename $$f .xz); \
+	done
+	chmod 644 debian/smol68k-bitstreams/usr/share/smol68k-bitstreams/images/*
+
+# the images are random-looking bitstreams; compressing them again is wasted time
+override_dh_compress:
+	dh_compress -Xmanifest.tsv -X.bin

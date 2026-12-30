@@ -1,0 +1,6 @@
+debian/.debhelper/
+debian/smol68k-bitstreams/
+debian/*.substvars
+debian/*.log
+debian/debhelper-build-stamp
+debian/files

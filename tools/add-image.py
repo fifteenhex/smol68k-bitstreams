@@ -3,7 +3,7 @@
 
   add-image.py BUILD_DIR --machine KEY [--board BOARD] --label TEXT --cpu CPU --status STATUS
                [--name NAME] [--min-host COMMIT] [--notes TEXT]
-  add-image.py --readme          rewrite the table in README.md from manifest.tsv
+  add-image.py --readme          sort manifest.tsv, rewrite the table in README.md
   add-image.py --check-readme    fail if README.md is not what --readme writes
 
 BUILD_DIR is a build output directory (smol68k.bin,
@@ -31,15 +31,19 @@ def read_manifest():
     return [dict(zip(COLS, l.split("\t"))) for l in lines[1:] if l]
 
 
+def order(rows):
+    return sorted(rows, key=lambda r: (r["label"].lower(), r["board"], r["file"]))
+
+
 def write_manifest(rows):
     with open(MANIFEST, "w") as f:
         f.write("\t".join(COLS) + "\n")
-        for r in rows:
+        for r in order(rows):
             f.write("\t".join(r[c] for c in COLS) + "\n")
 
 
 def table(rows):
-    cells = [TABLE_COLS] + [[r[c] for c in TABLE_COLS] for r in rows]
+    cells = [TABLE_COLS] + [[r[c] for c in TABLE_COLS] for r in order(rows)]
     w = [max(len(row[i]) for row in cells) for i in range(len(TABLE_COLS))]
     fmt = lambda row: "| " + " | ".join(c.ljust(w[i]) for i, c in enumerate(row)) + " |"
     out = [fmt(cells[0]), "| " + " | ".join("-" * x for x in w) + " |"]
@@ -83,10 +87,13 @@ def main():
     a = ap.parse_args()
     rows = read_manifest()
     if a.readme:
+        write_manifest(rows)
         txt = readme_text(rows); open(README, "w").write(txt); return
     if a.check_readme:
         if open(README).read() != readme_text(rows):
             sys.exit("README.md table is stale: run tools/add-image.py --readme")
+        if [r["file"] for r in rows] != [r["file"] for r in order(rows)]:
+            sys.exit("manifest.tsv is not sorted: run tools/add-image.py --readme")
         return
     if not (a.dir and a.machine and a.label and a.cpu and a.status):
         ap.error("need ARCHIVE_DIR --machine --label --cpu --status")

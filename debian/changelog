@@ -1,3 +1,9 @@
+smol68k-bitstreams (2026.12.30.4) unstable; urgency=medium
+
+  * TT030 750e154 replaces 0bdce65.
+
+ -- Daniel Palmer <me@0x0f.com>  Wed, 30 Dec 2026 22:55:29 +0900
+
 smol68k-bitstreams (2026.12.30.3) unstable; urgency=medium
 
   * A3000 (68030) 5960b2e replaces 93f103d and 1aae4f3.

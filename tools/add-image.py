@@ -102,6 +102,10 @@ def main():
         sys.exit("%s: timing not met (WNS %.3f)" % (d, w))
     if bs:
         bid, commit, mhz = a.build_id, a.build_id[:8], a.mhz or ""
+    elif a.build_id:
+        if not a.mhz:
+            sys.exit("--build-id needs --mhz")
+        bid, commit, mhz = a.build_id, a.build_id[:7], a.mhz
     else:
         log = open(os.path.join(d, "remote-job.log"), errors="replace").read()
         bid = re.findall(r"^(?:\s*\|\s*)?smol68k: BUILD_ID ([0-9a-f]{16})$", log, re.M)[-1]

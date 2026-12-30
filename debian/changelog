@@ -1,3 +1,9 @@
+smol68k-bitstreams (2026.12.30.5) unstable; urgency=medium
+
+  * One image per target: A4000T 5960b2e, SE/30 750e154.
+
+ -- Daniel Palmer <me@0x0f.com>  Thu, 31 Dec 2026 01:14:41 +0900
+
 smol68k-bitstreams (2026.12.30.4) unstable; urgency=medium
 
   * TT030 750e154 replaces 0bdce65.

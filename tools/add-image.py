@@ -120,7 +120,13 @@ def main():
                smol68k_commit=commit, cpu=a.cpu, mhz=mhz,
                date=time.strftime("%Y-%m-%d", time.gmtime(os.path.getmtime(src))),
                sha256=h, status=a.status, min_host=a.min_host, notes=a.notes)
-    rows = [r for r in rows if r["file"] != rel] + [row]
+    # one image per target (machine, board, label): the new one replaces the old
+    key = (row["machine"], row["board"], row["label"])
+    for r in rows:
+        if r["file"] != rel and (r["machine"], r["board"], r["label"]) == key:
+            os.remove(os.path.join(ROOT, r["file"]))
+            print("replaces %s" % r["file"])
+    rows = [r for r in rows if (r["machine"], r["board"], r["label"]) != key] + [row]
     write_manifest(rows)
     txt = readme_text(rows); open(README, "w").write(txt)
     print("added %s (%s, WNS %+.3f)" % (rel, bid, w))

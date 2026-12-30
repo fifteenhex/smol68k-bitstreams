@@ -20,5 +20,7 @@ for f in images/*.xz; do
 done
 dup=$(tail -n +2 manifest.tsv | cut -f5 | sort | uniq -d)
 [ -z "$dup" ] || err "duplicate build_id: $dup"
+tdup=$(tail -n +2 manifest.tsv | cut -f2-4 | sort | uniq -d)
+[ -z "$tdup" ] || err "more than one image for target: $tdup"
 if command -v python3 >/dev/null; then python3 tools/add-image.py --check-readme || fail=1; fi
 exit $fail

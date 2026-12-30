@@ -1,6 +1,4 @@
 file	machine	board	label	build_id	smol68k_commit	cpu	mhz	date	sha256	status	min_host	notes
-images/a3000z-030-77mhz-93f103d.bin.xz	a3000	AS02MC04	Amiga 3000 (68030)	93f103da30300000	93f103d	68030	76.9	2026-12-26	41095c7db96b5c309750927b001ff69b02547e92ede2d4d7ff69d840aaf165bb	tested		
-images/a3000z-030-77mhz-1aae4f3.bin.xz	a3000	AS02MC04	Amiga 3000 (68030)	1aae4f3a30300000	1aae4f3	68030	76.9	2026-12-30	c1644c5a86ab4345f8b315a44a7073b65e15fe427092ad076241c90f76cadc23	untested	1aae4f3	SCSI data through host memory; optional real bus errors
 images/a4000tz-p4-77mhz-fb1a588.bin.xz	a4000t	AS02MC04	Amiga 4000T + Picasso IV	fb1a588a4a400000	fb1a588	68040	76.9	2026-12-26	fbc677c142a349654fcb6be87c499b1acee05292c1c8c8436b1cd7d6b1f39546	tested		Zorro cards, no A4091
 images/a4000tz-p4-77mhz-1aae4f3.bin.xz	a4000t	AS02MC04	Amiga 4000T + Picasso IV	1aae4f3a4a400000	1aae4f3	68040	76.9	2026-12-30	a69e74ee9ec3b954f5040e97e414e866abcdee698c4baa5fa33620d92cf405e6	untested	1aae4f3	SCSI data through host memory; optional real bus errors
 images/mac-77mhz-0bdce65.bin.xz	quadra800	AS02MC04	Macintosh Quadra 800	0bdce653a8000000	0bdce65	68040	76.9	2026-12-24	d5ad2bc74d0f13f14b2169fe1d90fbb218f4c0b673fb26df8a3abe01a192fdf4	tested		boot with a fresh PRAM
@@ -12,3 +10,4 @@ images/a4000z-77mhz-0bdce65.bin.xz	a4000	AS02MC04	Amiga 4000 (68040)	0bdce65a4b0
 images/a3000z-040-77mhz-0bdce65.bin.xz	a3000	AS02MC04	Amiga 3000 (68040)	0bdce65a30400000	0bdce65	68040	76.9	2026-12-24	415715141ad6a4acb9c4b6041411ba3715e377a387f3f4e712979d67e6ad741b	tested		Zorro cards
 images/hp340-4537600.bin.xz	hp340	AS02MC04	HP 9000/340	4537600000000000	4537600	68030	16.7	2026-12-30	d16fb5aacfb2903cf9b64459166a90e1f54f14b2d1ec4633d34a70481dd1df5c	tested		98265A SCSI
 images/sun3x-b02ddca.bin.xz	sun3x	AS02MC04	Sun 3/80	b02ddca000000000	b02ddca	68030	10.0	2026-12-30	53b0925fb3c830cbf4f70c99dd553fb29bb64d853a3c67f06fbfab765c33fe27	tested	b02ddca	framebuffer, keyboard, mouse; serial console option
+images/a3000z-030-77mhz-5960b2e.bin.xz	a3000	AS02MC04	Amiga 3000 (68030)	5960b2ea30300000	5960b2e	68030	76.9	2026-12-30	39f828c6acae95641726dfa9a78045a5e84d0073ea10d6457ffad3329b8d8088	tested	df78107	Elfmania fixed (blitter nasty slots); RTC; SCSI data through host memory

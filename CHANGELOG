@@ -1,3 +1,4 @@
+2026-12-30  A3000 (68030) 5960b2e (Elfmania, RTC, floppy write) replaces 93f103d and 1aae4f3.
 2026-12-30  Sun 3/80 b02ddca (framebuffer, keyboard, mouse) replaces 06e90af0.
 2026-12-30  Added Sun 3/80 (06e90af0) and HP 9000/340 (4537600).
 2026-12-30  Initial images: A3000 (68030 and 68040), A4000 (68040), A4000T +

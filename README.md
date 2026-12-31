@@ -50,7 +50,7 @@ SystemVerilog, running Amiga, Atari, Macintosh, VME, HP, Sun and Apollo machines
 </tr>
 <tr>
 <td align="center"><img src="docs/screenshots/se30.png" width="400" alt="Macintosh SE/30"><br><b>Macintosh SE/30</b> &mdash; the Finder</td>
-<td align="center"><img src="docs/screenshots/mvme147.png" width="400" alt="Motorola MVME147"><br><b>Motorola MVME147</b> &mdash; 147-Bug monitor</td>
+<td align="center"><img src="docs/screenshots/mvme147.png" width="400" alt="Motorola MVME147"><br><b>Motorola MVME147</b> &mdash; 147-Bug, FPU test passed</td>
 </tr>
 <tr>
 <td align="center"><img src="docs/screenshots/mvme167.png" width="400" alt="Motorola MVME167"><br><b>Motorola MVME167</b> &mdash; 167Bug diagnostics</td>

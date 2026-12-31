@@ -1,3 +1,4 @@
+2026-12-31  MVME167 12e58ea (CD2401 DMA; System-mode self-test) replaces 4cba7b8.
 2026-12-31  Added Amiga 2000 2ae3e36.
 2026-12-31  README: new MVME147 screenshot.
 2026-12-31  MVME147 1d7a03db (FPU incl. packed decimal, IOT;T) replaces 0bdce65.

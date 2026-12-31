@@ -1,3 +1,9 @@
+smol68k-bitstreams (2026.12.31.7) unstable; urgency=medium
+
+  * MVME167 12e58ea.
+
+ -- Daniel Palmer <me@0x0f.com>  Fri, 01 Jan 2027 01:29:32 +0900
+
 smol68k-bitstreams (2026.12.31.6) unstable; urgency=medium
 
   * Added Amiga 2000.

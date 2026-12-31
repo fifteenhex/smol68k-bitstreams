@@ -11,6 +11,7 @@
 | dn3500    | AS02MC04 | Apollo DN3500                | 49a3a5b000000001 | 68030 | 10.0  | 2026-12-30 | tested    | Domain/OS 10.4; calendar RAM persists (--calram)                                    |
 | tt030     | AS02MC04 | Atari TT030                  | 750e154000000000 | 68030 | 32.3  | 2026-12-30 | tested    | TOS 3.06; 50 Hz ST mode, CPU throttle, PSG DC fix                                   |
 | hp340     | AS02MC04 | HP 9000/340                  | 4537600000000000 | 68030 | 16.7  | 2026-12-30 | tested    | 98265A SCSI                                                                         |
+| quadra700 | AS02MC04 | Macintosh Quadra 700         | 1212afb000000000 | 68040 | 25.0  | 2026-12-30 | tested    | Mac OS 7.5.3; floppy boot at power-on not yet                                       |
 | quadra800 | AS02MC04 | Macintosh Quadra 800         | 0bdce653a8000000 | 68040 | 76.9  | 2026-12-24 | tested    | boot with a fresh PRAM                                                              |
 | se30      | AS02MC04 | Macintosh SE/30              | 750e154000000000 | 68030 | 16.1  | 2026-12-30 | tested    | floppy (SWIM in IWM mode) fixed                                                     |
 | mvme147   | AS02MC04 | Motorola MVME147             | 0bdce65014700000 | 68030 | 25.0  | 2026-12-24 | tested    | 147-Bug                                                                             |

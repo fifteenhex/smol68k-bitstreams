@@ -1,3 +1,4 @@
+2026-12-31  Added Amiga 1200 0b5fb8c, Apollo DN3500 49a3a5b, MVME167 4cba7b8.
 2026-12-30  One image per target. A4000T 5960b2e replaces fb1a588 and 1aae4f3; SE/30 750e154 (floppy) replaces 0bdce65.
 2026-12-30  TT030 750e154 (50 Hz ST mode, CPU throttle, PSG DC fix) replaces 0bdce65.
 2026-12-30  A3000 (68030) 5960b2e (Elfmania, RTC, floppy write) replaces 93f103d and 1aae4f3.

@@ -75,8 +75,8 @@ def wns(path):
 
 
 def build_log(d):
-    """The build's own log: remote-job.log from vc.py, build.log from a plain run."""
-    for n in ("remote-job.log", "build.log"):
+    """The build log: remote-job.log (vc.py), build.log (plain run) or vivado.log."""
+    for n in ("remote-job.log", "build.log", "vivado.log"):
         if os.path.exists(os.path.join(d, n)):
             return open(os.path.join(d, n), errors="replace").read()
     return ""

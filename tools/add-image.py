@@ -74,6 +74,24 @@ def wns(path):
     return float(m.group(1))
 
 
+def build_log(d):
+    """The build's own log: remote-job.log from vc.py, build.log from a plain run."""
+    for n in ("remote-job.log", "build.log"):
+        if os.path.exists(os.path.join(d, n)):
+            return open(os.path.join(d, n), errors="replace").read()
+    return ""
+
+
+def wns_of(d):
+    """Setup WNS from timing.rpt, else the build's POST-ROUTE line."""
+    if os.path.exists(os.path.join(d, "timing.rpt")):
+        return wns(os.path.join(d, "timing.rpt"))
+    m = re.findall(r"POST-ROUTE: setup WNS (-?\d+\.\d+) ns", build_log(d))
+    if not m:
+        sys.exit("%s: no timing.rpt and no POST-ROUTE WNS in the build log" % d)
+    return float(m[-1])
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("dir", nargs="?")
@@ -104,7 +122,7 @@ def main():
     h = sha256(src)
     if sums.get(os.path.basename(src)) != h:
         sys.exit("%s: sha256 differs from the archive SHA256SUMS" % src)
-    w = wns(os.path.join(d, "timing.rpt"))
+    w = wns_of(d)
     if w < 0:
         sys.exit("%s: timing not met (WNS %.3f)" % (d, w))
     if bs:
@@ -114,7 +132,7 @@ def main():
             sys.exit("--build-id needs --mhz")
         bid, commit, mhz = a.build_id, a.build_id[:7], a.mhz
     else:
-        log = open(os.path.join(d, "remote-job.log"), errors="replace").read()
+        log = build_log(d)
         bid = re.findall(r"^(?:\s*\|\s*)?smol68k: BUILD_ID ([0-9a-f]{16})$", log, re.M)[-1]
         div = int(re.findall(r"BUILD_CFG [0-9a-f]+\s+\(\d+ core\(s\), div (\d+)\)", log)[-1])
         commit, mhz = bid[:7], a.mhz or "%.1f" % (1000.0 / div)

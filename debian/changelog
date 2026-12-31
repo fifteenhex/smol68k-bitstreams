@@ -1,3 +1,9 @@
+smol68k-bitstreams (2026.12.31.3) unstable; urgency=medium
+
+  * README screenshot gallery (not packaged).
+
+ -- Daniel Palmer <me@0x0f.com>  Thu, 31 Dec 2026 13:37:16 +0900
+
 smol68k-bitstreams (2026.12.31.2) unstable; urgency=medium
 
   * Added Atari Falcon030.

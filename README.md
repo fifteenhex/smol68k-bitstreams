@@ -1,5 +1,10 @@
 # smol68k-bitstreams
 
+FPGA recreations of classic 68k machines on the AS02MC04, a decommissioned Alibaba Cloud
+NIC with a Kintex UltraScale+ XCKU3P and no DRAM (main memory lives in the host RAM).
+These are the flash images for smol68k, an MC68030/MC68040-compatible SoC in
+SystemVerilog, running Amiga, Atari, Macintosh, VME, HP, Sun and Apollo machines.
+
 <!-- table -->
 | machine   | board    | label                        | build_id         | cpu   | mhz   | date       | status    | notes                                                                               |
 | --------- | -------- | ---------------------------- | ---------------- | ----- | ----- | ---------- | --------- | ----------------------------------------------------------------------------------- |
@@ -20,3 +25,36 @@
 | bootslop  | AS02MC04 | Multiboot bootstrap (slot 0) | 7d8ec40700000000 | none  | 100.0 | 2026-12-23 | bootstrap | multiboot bootstrap, flash slot 0                                                   |
 | sun3x     | AS02MC04 | Sun 3/80                     | b02ddca000000000 | 68030 | 10.0  | 2026-12-30 | tested    | framebuffer, keyboard, mouse; serial console option                                 |
 <!-- /table -->
+
+## Gallery
+
+<table>
+<tr>
+<td align="center"><img src="docs/screenshots/a3000.png" width="400" alt="Amiga 3000"><br><b>Amiga 3000</b> &mdash; Elfmania</td>
+<td align="center"><img src="docs/screenshots/a4000.png" width="400" alt="Amiga 4000"><br><b>Amiga 4000</b> &mdash; Superfrog</td>
+</tr>
+<tr>
+<td align="center"><img src="docs/screenshots/a4000t.png" width="400" alt="Amiga 4000T + Picasso IV"><br><b>Amiga 4000T + Picasso IV</b> &mdash; an 800x600 RTG screen</td>
+<td align="center"><img src="docs/screenshots/a1200.png" width="400" alt="Amiga 1200"><br><b>Amiga 1200</b> &mdash; Workbench 3.1 (AGA)</td>
+</tr>
+<tr>
+<td align="center"><img src="docs/screenshots/tt030.png" width="400" alt="Atari TT030"><br><b>Atari TT030</b> &mdash; Xenon</td>
+<td align="center"><img src="docs/screenshots/falcon030.png" width="400" alt="Atari Falcon030"><br><b>Atari Falcon030</b> &mdash; EmuTOS desktop, IDE disk</td>
+</tr>
+<tr>
+<td align="center"><img src="docs/screenshots/quadra800.png" width="400" alt="Macintosh Quadra 800"><br><b>Macintosh Quadra 800</b> &mdash; Mac OS 7.5.3</td>
+<td align="center"><img src="docs/screenshots/quadra700.png" width="400" alt="Macintosh Quadra 700"><br><b>Macintosh Quadra 700</b> &mdash; Mac OS 7.5.3</td>
+</tr>
+<tr>
+<td align="center"><img src="docs/screenshots/se30.png" width="400" alt="Macintosh SE/30"><br><b>Macintosh SE/30</b> &mdash; the Finder</td>
+<td align="center"><img src="docs/screenshots/mvme147.png" width="400" alt="Motorola MVME147"><br><b>Motorola MVME147</b> &mdash; 147-Bug monitor</td>
+</tr>
+<tr>
+<td align="center"><img src="docs/screenshots/mvme167.png" width="400" alt="Motorola MVME167"><br><b>Motorola MVME167</b> &mdash; 167Bug diagnostics</td>
+<td align="center"><img src="docs/screenshots/hp340.png" width="400" alt="HP 9000/340"><br><b>HP 9000/340</b> &mdash; boot ROM</td>
+</tr>
+<tr>
+<td align="center"><img src="docs/screenshots/sun3x.png" width="400" alt="Sun 3/80"><br><b>Sun 3/80</b> &mdash; SunOS 4.1.1 booting</td>
+<td align="center"><img src="docs/screenshots/dn3500.png" width="400" alt="Apollo DN3500"><br><b>Apollo DN3500</b> &mdash; Domain/OS 10.4 shell</td>
+</tr>
+</table>

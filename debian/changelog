@@ -1,3 +1,9 @@
+smol68k-bitstreams (2026.12.31.8) unstable; urgency=medium
+
+  * Sun 3/80 70a66cb (faster SCSI; Linux/Debian).
+
+ -- Daniel Palmer <me@0x0f.com>  Fri, 01 Jan 2027 03:31:55 +0900
+
 smol68k-bitstreams (2026.12.31.7) unstable; urgency=medium
 
   * MVME167 12e58ea.

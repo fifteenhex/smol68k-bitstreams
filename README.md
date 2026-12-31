@@ -27,7 +27,7 @@ SystemVerilog, running Amiga, Atari, Macintosh, VME, HP, Sun and Apollo machines
 | mvme147   | AS02MC04 | Motorola MVME147               | 1d7a03db00000000 | 68030 | 25.0  | 2026-12-31 | tested    | 147-Bug (FPU incl. packed decimal, IOT;T); Linux                                    |
 | mvme167   | AS02MC04 | Motorola MVME167               | 012e58ea00000000 | 68040 | 25.0  | 2026-12-31 | tested    | 167Bug, System-mode self-test (CD2401 DMA); NVRAM persists (--nvram)                |
 | bootslop  | AS02MC04 | Multiboot bootstrap (slot 0)   | 7d8ec40700000000 | none  | 100.0 | 2026-12-23 | bootstrap | multiboot bootstrap, flash slot 0                                                   |
-| sun3x     | AS02MC04 | Sun 3/80                       | b02ddca000000000 | 68030 | 10.0  | 2026-12-30 | tested    | framebuffer, keyboard, mouse; serial console option                                 |
+| sun3x     | AS02MC04 | Sun 3/80                       | 70a66cb700000000 | 68030 | 10.0  | 2026-12-31 | tested    | SunOS 4.1.1; Linux/Debian (64 MiB)                                                  |
 <!-- /table -->
 
 ## Gallery
@@ -58,7 +58,7 @@ SystemVerilog, running Amiga, Atari, Macintosh, VME, HP, Sun and Apollo machines
 <td align="center"><img src="docs/screenshots/hp340.png" width="400" alt="HP 9000/340"><br><b>HP 9000/340</b> &mdash; boot ROM</td>
 </tr>
 <tr>
-<td align="center"><img src="docs/screenshots/sun3x.png" width="400" alt="Sun 3/80"><br><b>Sun 3/80</b> &mdash; SunOS 4.1.1 booting</td>
+<td align="center"><img src="docs/screenshots/sun3x.png" width="400" alt="Sun 3/80"><br><b>Sun 3/80</b> &mdash; Debian (Linux) login and shell</td>
 <td align="center"><img src="docs/screenshots/dn3500.png" width="400" alt="Apollo DN3500"><br><b>Apollo DN3500</b> &mdash; Domain/OS 10.4 shell</td>
 </tr>
 <tr>

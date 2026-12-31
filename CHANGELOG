@@ -1,3 +1,4 @@
+2027-01-01  Sun 3/80 70a66cb (faster SCSI: 508-524 KB/s; 64 MiB default; Linux/Debian) replaces b02ddca.
 2026-12-31  MVME167 12e58ea (CD2401 DMA; System-mode self-test) replaces 4cba7b8.
 2026-12-31  Added Amiga 2000 2ae3e36.
 2026-12-31  README: new MVME147 screenshot.

@@ -1,5 +1,6 @@
 file	machine	board	label	build_id	smol68k_commit	cpu	mhz	date	sha256	status	min_host	notes
 images/a1200-0b5fb8c0.bin.xz	a1200	AS02MC04	Amiga 1200 (68040)	0b5fb8c000000000	0b5fb8c	68040	76.9	2026-12-30	86a2175cf55262ef9f919ddd3c3d5f92e7b62319d18562e2fcef860672d1ab4a	tested	0b5fb8c	IDE, AGA, floppy
+images/a2000-2ae3e36a.bin.xz	a2000	AS02MC04	Amiga 2000 + A2630-style 68030	2ae3e36a00000000	2ae3e36	68030	76.9	2026-12-31	58716cd8908db634e21296ef8150458bb356f6f9a8a7db0adc8bd120e19b9369	tested	cf2a37a	OCS; A2091 SCSI (needs --a2091-rom); 8 MiB fast RAM
 images/a3000z-030-77mhz-5960b2e.bin.xz	a3000	AS02MC04	Amiga 3000 (68030)	5960b2ea30300000	5960b2e	68030	76.9	2026-12-30	39f828c6acae95641726dfa9a78045a5e84d0073ea10d6457ffad3329b8d8088	tested	df78107	Elfmania fixed (blitter nasty slots); RTC; SCSI data through host memory
 images/a3000z-040-77mhz-0bdce65.bin.xz	a3000	AS02MC04	Amiga 3000 (68040)	0bdce65a30400000	0bdce65	68040	76.9	2026-12-24	415715141ad6a4acb9c4b6041411ba3715e377a387f3f4e712979d67e6ad741b	tested		Zorro cards
 images/a4000z-77mhz-0bdce65.bin.xz	a4000	AS02MC04	Amiga 4000 (68040)	0bdce65a4b000000	0bdce65	68040	76.9	2026-12-24	fc933a596139d70e33e53e14d1891aeaac80af470d36351b040de2b6cecf560c	tested		Zorro cards

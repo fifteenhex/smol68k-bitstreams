@@ -5,6 +5,9 @@ NIC with a Kintex UltraScale+ XCKU3P and no DRAM (main memory lives in the host 
 These are the flash images for smol68k, an MC68030/MC68040-compatible SoC in
 SystemVerilog, running Amiga, Atari, Macintosh, VME, HP, Sun and Apollo machines.
 
+<p align="center"><img src="docs/epyc-rig.jpg" width="700" alt="The test rig"><br>
+<em>Kindly built and tested by our friend Epyc and 4 AS02MC04s.</em></p>
+
 <!-- table -->
 | machine   | board    | label                        | build_id         | cpu   | mhz   | date       | status    | notes                                                                               |
 | --------- | -------- | ---------------------------- | ---------------- | ----- | ----- | ---------- | --------- | ----------------------------------------------------------------------------------- |

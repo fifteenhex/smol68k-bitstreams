@@ -1,3 +1,9 @@
+smol68k-bitstreams (2027.01.01.2) unstable; urgency=medium
+
+  * Falcon030 3598b12 (blitter HOG).
+
+ -- Daniel Palmer <me@0x0f.com>  Fri, 01 Jan 2027 10:21:18 +0900
+
 smol68k-bitstreams (2027.01.01.1) unstable; urgency=medium
 
   * Quadra 800 7b4b46e at 83.3 MHz.

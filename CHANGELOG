@@ -1,3 +1,4 @@
+2027-01-01  Quadra 700 note: boots from floppy at power-on (the fault was the test floppy).
 2027-01-01  Falcon030 3598b12 (blitter HOG holds the CPU) replaces 340cccf.
 2027-01-01  Quadra 800 7b4b46e at 83.3 MHz replaces 0bdce65 (76.9 MHz).
 2027-01-01  Sun 3/80 70a66cb (faster SCSI: 508-524 KB/s; 64 MiB default; Linux/Debian) replaces b02ddca.

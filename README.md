@@ -21,7 +21,7 @@ SystemVerilog, running Amiga, Atari, Macintosh, VME, HP, Sun and Apollo machines
 | falcon030 | AS02MC04 | Atari Falcon030                | 3598b12000000000 | 68030 | 16.1  | 2026-12-31 | tested    | TOS 4.04 / EmuTOS; IDE (EmuTOS); blitter HOG holds the CPU                          |
 | tt030     | AS02MC04 | Atari TT030                    | 750e154000000000 | 68030 | 32.3  | 2026-12-30 | tested    | TOS 3.06; 50 Hz ST mode, CPU throttle, PSG DC fix                                   |
 | hp340     | AS02MC04 | HP 9000/340                    | 4537600000000000 | 68030 | 16.7  | 2026-12-30 | tested    | 98265A SCSI                                                                         |
-| quadra700 | AS02MC04 | Macintosh Quadra 700           | 1212afb000000000 | 68040 | 25.0  | 2026-12-30 | tested    | Mac OS 7.5.3; floppy boot at power-on not yet                                       |
+| quadra700 | AS02MC04 | Macintosh Quadra 700           | 1212afb000000000 | 68040 | 25.0  | 2026-12-30 | tested    | Mac OS 7.5.3; boots from floppy at power-on                                         |
 | quadra800 | AS02MC04 | Macintosh Quadra 800           | 7b4b46e000000002 | 68040 | 83.3  | 2026-12-31 | tested    | boot with a fresh PRAM                                                              |
 | se30      | AS02MC04 | Macintosh SE/30                | 750e154000000000 | 68030 | 16.1  | 2026-12-30 | tested    | floppy (SWIM in IWM mode) fixed                                                     |
 | mvme147   | AS02MC04 | Motorola MVME147               | 1d7a03db00000000 | 68030 | 25.0  | 2026-12-31 | tested    | 147-Bug (FPU incl. packed decimal, IOT;T); Linux                                    |

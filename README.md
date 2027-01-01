@@ -9,25 +9,25 @@ SystemVerilog, running Amiga, Atari, Macintosh, VME, HP, Sun and Apollo machines
 <em>Kindly built and tested by our friend Epyc and 4 AS02MC04s.</em></p>
 
 <!-- table -->
-| machine   | board    | label                          | build_id         | cpu   | mhz   | date       | status    | notes                                                                               |
-| --------- | -------- | ------------------------------ | ---------------- | ----- | ----- | ---------- | --------- | ----------------------------------------------------------------------------------- |
-| a1200     | AS02MC04 | Amiga 1200 (68040)             | 0b5fb8c000000000 | 68040 | 76.9  | 2026-12-30 | tested    | IDE, AGA, floppy                                                                    |
-| a2000     | AS02MC04 | Amiga 2000 + A2630-style 68030 | 2ae3e36a00000000 | 68030 | 76.9  | 2026-12-31 | tested    | OCS; A2091 SCSI (needs --a2091-rom); 8 MiB fast RAM                                 |
-| a3000     | AS02MC04 | Amiga 3000 (68030)             | 5960b2ea30300000 | 68030 | 76.9  | 2026-12-30 | tested    | Elfmania fixed (blitter nasty slots); RTC; SCSI data through host memory            |
-| a3000     | AS02MC04 | Amiga 3000 (68040)             | 0bdce65a30400000 | 68040 | 76.9  | 2026-12-24 | tested    | Zorro cards                                                                         |
-| a4000     | AS02MC04 | Amiga 4000 (68040)             | 0bdce65a4b000000 | 68040 | 76.9  | 2026-12-24 | tested    | Zorro cards                                                                         |
-| a4000t    | AS02MC04 | Amiga 4000T + Picasso IV       | 5960b2ea4a400000 | 68040 | 76.9  | 2026-12-30 | tested    | Zorro cards, no A4091; Picasso IV Auto display switch; IDE READ/WRITE MULTIPLE; RTC |
-| dn3500    | AS02MC04 | Apollo DN3500                  | 49a3a5b000000001 | 68030 | 10.0  | 2026-12-30 | tested    | Domain/OS 10.4; calendar RAM persists (--calram)                                    |
-| falcon030 | AS02MC04 | Atari Falcon030                | 3598b12000000000 | 68030 | 16.1  | 2026-12-31 | tested    | TOS 4.04 / EmuTOS; IDE (EmuTOS); blitter HOG holds the CPU                          |
-| tt030     | AS02MC04 | Atari TT030                    | 750e154000000000 | 68030 | 32.3  | 2026-12-30 | tested    | TOS 3.06; 50 Hz ST mode, CPU throttle, PSG DC fix                                   |
-| hp340     | AS02MC04 | HP 9000/340                    | 4537600000000000 | 68030 | 16.7  | 2026-12-30 | tested    | 98265A SCSI                                                                         |
-| quadra700 | AS02MC04 | Macintosh Quadra 700           | 1212afb000000000 | 68040 | 25.0  | 2026-12-30 | tested    | Mac OS 7.5.3; boots from floppy at power-on                                         |
-| quadra800 | AS02MC04 | Macintosh Quadra 800           | 7b4b46e000000002 | 68040 | 83.3  | 2026-12-31 | tested    | boot with a fresh PRAM                                                              |
-| se30      | AS02MC04 | Macintosh SE/30                | 750e154000000000 | 68030 | 16.1  | 2026-12-30 | tested    | floppy (SWIM in IWM mode) fixed                                                     |
-| mvme147   | AS02MC04 | Motorola MVME147               | 1d7a03db00000000 | 68030 | 25.0  | 2026-12-31 | tested    | 147-Bug (FPU incl. packed decimal, IOT;T); Linux                                    |
-| mvme167   | AS02MC04 | Motorola MVME167               | 012e58ea00000000 | 68040 | 25.0  | 2026-12-31 | tested    | 167Bug, System-mode self-test (CD2401 DMA); NVRAM persists (--nvram)                |
-| bootslop  | AS02MC04 | Multiboot bootstrap (slot 0)   | 7d8ec40700000000 | none  | 100.0 | 2026-12-23 | bootstrap | multiboot bootstrap, flash slot 0                                                   |
-| sun3x     | AS02MC04 | Sun 3/80                       | 70a66cb700000000 | 68030 | 10.0  | 2026-12-31 | tested    | SunOS 4.1.1; Linux/Debian (64 MiB)                                                  |
+| machine   | board    | label                          | build_id         | cpu   | mhz   | date       | status    | notes                                                                                                       |
+| --------- | -------- | ------------------------------ | ---------------- | ----- | ----- | ---------- | --------- | ----------------------------------------------------------------------------------------------------------- |
+| a1200     | AS02MC04 | Amiga 1200 (68040)             | 0b5fb8c000000000 | 68040 | 76.9  | 2026-12-30 | tested    | IDE, AGA, floppy                                                                                            |
+| a2000     | AS02MC04 | Amiga 2000 + A2630-style 68030 | 2ae3e36a00000000 | 68030 | 76.9  | 2026-12-31 | tested    | OCS; A2091 SCSI (needs --a2091-rom); 8 MiB fast RAM                                                         |
+| a3000     | AS02MC04 | Amiga 3000 (68030)             | 5960b2ea30300000 | 68030 | 76.9  | 2026-12-30 | tested    | Elfmania fixed (blitter nasty slots); RTC; SCSI data through host memory                                    |
+| a3000     | AS02MC04 | Amiga 3000 (68040)             | 0bdce65a30400000 | 68040 | 76.9  | 2026-12-24 | tested    | Zorro cards                                                                                                 |
+| a4000     | AS02MC04 | Amiga 4000 (68040)             | 0bdce65a4b000000 | 68040 | 76.9  | 2026-12-24 | tested    | Zorro cards                                                                                                 |
+| a4000t    | AS02MC04 | Amiga 4000T + Picasso IV       | 5960b2ea4a400000 | 68040 | 76.9  | 2026-12-30 | tested    | Zorro cards, no A4091; Picasso IV Auto display switch; IDE READ/WRITE MULTIPLE; RTC                         |
+| dn3500    | AS02MC04 | Apollo DN3500                  | 49a3a5b000000001 | 68030 | 10.0  | 2026-12-30 | tested    | Domain/OS 10.4; calendar RAM persists (--calram)                                                            |
+| falcon030 | AS02MC04 | Atari Falcon030                | 3598b12000000000 | 68030 | 16.1  | 2026-12-31 | tested    | TOS 4.04 / EmuTOS; IDE (EmuTOS); blitter HOG holds the CPU                                                  |
+| tt030     | AS02MC04 | Atari TT030                    | 750e154000000000 | 68030 | 32.3  | 2026-12-30 | tested    | TOS 3.06; 50 Hz ST mode, CPU throttle, PSG DC fix                                                           |
+| hp340     | AS02MC04 | HP 9000/340                    | 4537600000000000 | 68030 | 16.7  | 2026-12-30 | tested    | 98265A SCSI                                                                                                 |
+| quadra700 | AS02MC04 | Macintosh Quadra 700           | 1212afb000000000 | 68040 | 25.0  | 2026-12-30 | tested    | Mac OS 7.5.3; boots from floppy at power-on                                                                 |
+| quadra800 | AS02MC04 | Macintosh Quadra 800           | 7b4b46e000000002 | 68040 | 83.3  | 2026-12-31 | tested    | boot with a fresh PRAM                                                                                      |
+| se30      | AS02MC04 | Macintosh SE/30                | 750e154000000000 | 68030 | 16.1  | 2026-12-30 | tested    | floppy (SWIM in IWM mode) fixed                                                                             |
+| mvme147   | AS02MC04 | Motorola MVME147               | 2da7feed00000000 | 68030 | 25.0  | 2027-01-01 | tested    | 147-Bug (FPU incl. packed decimal, IOT;T); NVRAM persists (--nvram); U-Boot from ROM bank 2 (--rom2); Linux |
+| mvme167   | AS02MC04 | Motorola MVME167               | 012e58ea00000000 | 68040 | 25.0  | 2026-12-31 | tested    | 167Bug, System-mode self-test (CD2401 DMA); NVRAM persists (--nvram)                                        |
+| bootslop  | AS02MC04 | Multiboot bootstrap (slot 0)   | 7d8ec40700000000 | none  | 100.0 | 2026-12-23 | bootstrap | multiboot bootstrap, flash slot 0                                                                           |
+| sun3x     | AS02MC04 | Sun 3/80                       | 70a66cb700000000 | 68030 | 10.0  | 2026-12-31 | tested    | SunOS 4.1.1; Linux/Debian (64 MiB)                                                                          |
 <!-- /table -->
 
 ## Gallery

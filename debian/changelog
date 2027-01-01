@@ -1,3 +1,9 @@
+smol68k-bitstreams (2027.01.01.4) unstable; urgency=medium
+
+  * MVME147 2da7feed (NVRAM, ROM bank 2).
+
+ -- Daniel Palmer <me@0x0f.com>  Fri, 01 Jan 2027 12:14:10 +0900
+
 smol68k-bitstreams (2027.01.01.3) unstable; urgency=medium
 
   * Quadra 700 note: boots from floppy at power-on.

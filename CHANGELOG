@@ -1,3 +1,4 @@
+2027-01-01  DN3500 d4a7132 at 25 MHz (the real clock; needs smol68k 4b3f5ca or later) replaces 49a3a5b.
 2027-01-01  MVME147 2da7feed (NVRAM host path, --rom2, WD33C93 service request) replaces 1d7a03db.
 2027-01-01  Quadra 700 note: boots from floppy at power-on (the fault was the test floppy).
 2027-01-01  Falcon030 3598b12 (blitter HOG holds the CPU) replaces 340cccf.

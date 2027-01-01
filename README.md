@@ -58,14 +58,15 @@ SystemVerilog, running Amiga, Atari, Macintosh, VME, HP, Sun and Apollo machines
 <td align="center"><img src="docs/screenshots/hp340.png" width="400" alt="HP 9000/340"><br><b>HP 9000/340</b> &mdash; boot ROM</td>
 </tr>
 <tr>
+<td align="center"><img src="docs/screenshots/sun3x-prom.png" width="400" alt="Sun 3/80 boot PROM"><br><b>Sun 3/80</b> &mdash; boot PROM 3.0.3 and SunOS 4.1.1 booting</td>
 <td align="center"><img src="docs/screenshots/sun3x.png" width="400" alt="Sun 3/80"><br><b>Sun 3/80</b> &mdash; Debian (Linux) login and shell</td>
-<td align="center"><img src="docs/screenshots/dn3500.png" width="400" alt="Apollo DN3500"><br><b>Apollo DN3500</b> &mdash; Domain/OS 10.4 shell</td>
 </tr>
 <tr>
 <td align="center"><img src="docs/screenshots/sun3x-sunview.png" width="400" alt="Sun 3/80 running SunView"><br><b>Sun 3/80</b> &mdash; SunOS 4.1.1, SunView</td>
 <td align="center"><img src="docs/screenshots/sun3x-openwindows.png" width="400" alt="Sun 3/80 running OpenWindows 2.0"><br><b>Sun 3/80</b> &mdash; SunOS 4.1.1, OpenWindows 2.0</td>
 </tr>
 <tr>
+<td align="center"><img src="docs/screenshots/dn3500.png" width="400" alt="Apollo DN3500"><br><b>Apollo DN3500</b> &mdash; Domain/OS 10.4 shell</td>
 <td align="center"><img src="docs/screenshots/a2000.png" width="400" alt="Amiga 2000"><br><b>Amiga 2000</b> &mdash; Workbench 3.1 from an A2091 SCSI disk</td>
 </tr>
 </table>

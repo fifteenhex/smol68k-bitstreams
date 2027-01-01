@@ -1,3 +1,10 @@
+2027-01-01  Amiga 4000T + Picasso IV 15a2f67 (fill timing and Lisa lane 0 as the real A4000; acct: 152 PASS, 0 FAIL) replaces 5960b2e.
+2027-01-01  Amiga 4000 15a2f67 (fill timing, Lisa lane 0, Paula disk restart) replaces 0bdce65.
+2027-01-01  Amiga 3000 (68040) 15a2f67 (Golden Axe loader, fill timing, Lisa lane 0) replaces 0bdce65.
+2027-01-01  Amiga 3000 (68030) 15a2f67 (Golden Axe loader passes; Elfmania still works) replaces 5960b2e.
+2027-01-01  Amiga 2000 15a2f67 (Paula disk restart) replaces 2ae3e36.
+2027-01-01  Amiga 1200 15a2f67 (fill timing, Lisa lane 0, Paula disk restart) replaces 0b5fb8c.
+2027-01-01  Amiga images carry the per-card A2065 MAC (00:80:10 + 24 bits from the card DNA; needs smol68k 15a2f67 to set it, older hosts leave the fixed one).
 2027-01-01  DN3500 d4a7132 at 25 MHz (the real clock; needs smol68k 4b3f5ca or later) replaces 49a3a5b.
 2027-01-01  MVME147 2da7feed (NVRAM host path, --rom2, WD33C93 service request) replaces 1d7a03db.
 2027-01-01  Quadra 700 note: boots from floppy at power-on (the fault was the test floppy).

@@ -1,3 +1,12 @@
+smol68k-bitstreams (2027.01.01.6) unstable; urgency=medium
+
+  * Amiga 1200, 2000, 3000 (030 and 040), 4000 and 4000T rebuilt from
+    smol68k 15a2f67e / amigachips 80e5cbc: blitter fill idle cycle, Lisa
+    FMODE 3 lane 0, Paula DSKLEN restart waits for its own sync (Golden Axe),
+    per-card A2065 MAC.
+
+ -- Daniel Palmer <me@0x0f.com>  Fri, 01 Jan 2027 20:59:33 +0900
+
 smol68k-bitstreams (2027.01.01.5) unstable; urgency=medium
 
   * DN3500 d4a7132 at 25 MHz.

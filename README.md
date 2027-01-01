@@ -70,3 +70,6 @@ SystemVerilog, running Amiga, Atari, Macintosh, VME, HP, Sun and Apollo machines
 <td align="center"><img src="docs/screenshots/a2000.png" width="400" alt="Amiga 2000"><br><b>Amiga 2000</b> &mdash; Workbench 3.1 from an A2091 SCSI disk</td>
 </tr>
 </table>
+
+<p align="center">.. of course it can play <b>Starstruck</b> by TBL (and yes, I did waste ~7MB of storage space for this)<br><br>
+<img src="docs/screenshots/a4000t-starstruck.gif" alt="Starstruck by The Black Lotus running on the A4000T"></p>
